@@ -1,4 +1,5 @@
 The first iteration of mock-up wireframes.
+Lots of changes were made in the process of making the site.
 
 ![Screenshot 2023-09-12 192145](https://github.com/ansorokey/Fifth-Fleet/assets/102431792/3f0412d4-fc66-4f06-b4c6-e3f874a4c54e)
 ![Screenshot 2023-09-12 192820](https://github.com/ansorokey/Fifth-Fleet/assets/102431792/101b7c78-7d06-4c4e-aca2-c1c3b78eeca1)
